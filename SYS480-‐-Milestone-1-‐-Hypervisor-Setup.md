@@ -18,3 +18,8 @@
 
 <img width="1025" height="770" alt="{385765C2-F5E2-4D83-B4C4-D510E5F35B52}" src="https://github.com/user-attachments/assets/da7925c9-5e2a-4609-b923-e57793526425" />
 
+<p>Set your root password when prompted and then click f11 to confirm the installation.</p>
+
+<img width="1026" height="680" alt="{EDBF961F-1C07-4BD6-B495-2CA6ED4F41C2}" src="https://github.com/user-attachments/assets/3c4ba637-68e1-47ee-acd8-2833dda425e2" />
+
+
