@@ -22,4 +22,10 @@
 
 <img width="1026" height="680" alt="{EDBF961F-1C07-4BD6-B495-2CA6ED4F41C2}" src="https://github.com/user-attachments/assets/3c4ba637-68e1-47ee-acd8-2833dda425e2" />
 
+## Configure supermicro networking
+
+## Configure within vmware vcenter
+
+## Install chrome remote desktop
+
 
