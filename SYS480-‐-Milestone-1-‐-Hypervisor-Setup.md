@@ -14,3 +14,7 @@
 
 <img width="1292" height="864" alt="{9A8CC128-E0F0-4628-9F21-E9E57AD991C1}" src="https://github.com/user-attachments/assets/e562f249-b977-4299-976d-be6506507886" />
 
+<p>Accept the eula then choose the drive with the less amount of space. An * means we need to overwrite what is already there. Arrow down to reset the drive and click space to select the option before hitting enter.</p>
+
+<img width="1025" height="770" alt="{385765C2-F5E2-4D83-B4C4-D510E5F35B52}" src="https://github.com/user-attachments/assets/da7925c9-5e2a-4609-b923-e57793526425" />
+
