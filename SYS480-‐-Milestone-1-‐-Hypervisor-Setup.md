@@ -1,3 +1,3 @@
 ## SYS480 - Milestone 1 - Hypervisor Setup
 
-<img width="2560" height="1080" alt="{B6195244-9831-43B9-8ED1-9A84A5409552}" src="https://github.com/user-attachments/assets/11983637-a4da-4c74-a822-f96fecf22335" />
+<img width="643" height="386" alt="{7EA91B54-5AC2-4B06-80BC-4C39153AE1E3}" src="https://github.com/user-attachments/assets/98fffe63-b0be-4315-bca9-52f7ddddcf33" />
