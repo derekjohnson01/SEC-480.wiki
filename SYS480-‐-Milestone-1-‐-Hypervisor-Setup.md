@@ -24,7 +24,13 @@
 
 ## Configure supermicro networking
 
+<p>Select IPv4 configuration and set the ip that is assigned in the google sheet and the default gateway.</P>
+
+<img width="799" height="600" alt="{E07D5EB2-66CE-4799-B70C-0254F664842D}" src="https://github.com/user-attachments/assets/a1829b59-b6c8-4ff9-986c-5de3b1b6eab0" />
+
 ## Configure within vmware vcenter
+
+
 
 ## Install chrome remote desktop
 
