@@ -30,7 +30,11 @@
 
 ## Configure within vmware vcenter
 
+<P>My supermicro server second drive is not showing in vmware vcenter so I will not be making a second datastore.</p>
 
+<p>To configure networking we need to first create a virtual switch named 480-WAN this will be used by the 480-WAN port group.</P>
+
+<img width="798" height="355" alt="{983BD3CD-7634-4690-82D1-2B2FF39D09DC}" src="https://github.com/user-attachments/assets/7f8eef57-e68a-4835-b223-8586ec10542a" />
 
 ## Install chrome remote desktop
 
