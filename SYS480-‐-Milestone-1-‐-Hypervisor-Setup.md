@@ -36,6 +36,10 @@
 
 <img width="798" height="355" alt="{983BD3CD-7634-4690-82D1-2B2FF39D09DC}" src="https://github.com/user-attachments/assets/7f8eef57-e68a-4835-b223-8586ec10542a" />
 
+<p>Next, we want to create a port group named 480-WAN and attach the 480-WAN virtual switch.
+
+<img width="480" height="303" alt="{8BA9B09A-0EA2-4DC6-BB0B-14EE87A09844}" src="https://github.com/user-attachments/assets/87faf04f-0a69-4790-a20f-fc5242905eea" />
+
 ## Install chrome remote desktop
 
 
