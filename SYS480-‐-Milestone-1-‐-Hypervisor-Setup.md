@@ -40,6 +40,13 @@
 
 <img width="480" height="303" alt="{8BA9B09A-0EA2-4DC6-BB0B-14EE87A09844}" src="https://github.com/user-attachments/assets/87faf04f-0a69-4790-a20f-fc5242905eea" />
 
+## Vyos config
+
+## Configure ubuntu
+
+wget the following url
+https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-desktop.sh
+
 ## Install chrome remote desktop
 
 
