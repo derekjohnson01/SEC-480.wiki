@@ -44,8 +44,19 @@
 
 ## Configure ubuntu
 
-wget the following url
+<p>wget the following url</P>
+
 https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-desktop.sh
+
+<p>VM settings for base xubuntu</P>
+
+<img width="799" height="609" alt="{00DE1D36-D72A-43E7-8CBE-CE96B7F1F0A0}" src="https://github.com/user-attachments/assets/41572eef-6aed-4718-b64a-e544e35ec568" />
+
+<p>Take a base screenshot.</p>
+
+<p>Next, configure your network interface.</p>
+
+<img width="594" height="540" alt="{5752BF2B-940E-49EA-B41D-CC290E7A58ED}" src="https://github.com/user-attachments/assets/e5d6f773-d731-4628-9c37-5ffcd44d9b8c" />
 
 ## Install chrome remote desktop
 
