@@ -58,6 +58,12 @@ https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms
 
 <img width="594" height="540" alt="{5752BF2B-940E-49EA-B41D-CC290E7A58ED}" src="https://github.com/user-attachments/assets/e5d6f773-d731-4628-9c37-5ffcd44d9b8c" />
 
+<p>To restart networking on the new xubuntu.</P>
+
+```
+sudo systemctl restart systemd-networkd
+```
+
 ## Install chrome remote desktop
 
 
