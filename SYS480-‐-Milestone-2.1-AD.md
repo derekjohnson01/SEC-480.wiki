@@ -14,6 +14,11 @@
 
 <img width="857" height="701" alt="{C86F6415-8F67-4296-BA9C-831BD5428860}" src="https://github.com/user-attachments/assets/31587211-15ab-444f-85df-d160c1925990" />
 
+<p>Wait for updates to finish and then reboot. It may take multiple checks to find all updates.</p>
+
+<img width="929" height="508" alt="{F1CC2E6C-6A4F-45BF-A110-3FB80D089EBB}" src="https://github.com/user-attachments/assets/afe825d5-4b12-4e64-b7ee-2672342b2447" />
+
+
 
 
 
