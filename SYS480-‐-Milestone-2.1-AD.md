@@ -4,3 +4,12 @@
 
 <img width="1022" height="499" alt="{87647103-48B4-4629-B423-D1B946046810}" src="https://github.com/user-attachments/assets/928311bd-d43c-4745-a062-19a1629edbdc" />
 
+<p>VM settings.</p>
+
+<img width="793" height="606" alt="{B72371B5-D2B8-490B-8651-3AB6C0FACACC}" src="https://github.com/user-attachments/assets/ced5f91e-d440-4b62-bd4e-376ebc09fbb4" />
+
+<p>Choose install windows using english for language and keyboard load out. Select to install a new version of Windows server.</P>
+
+
+
+
