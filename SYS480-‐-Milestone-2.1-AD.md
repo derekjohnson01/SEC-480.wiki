@@ -26,6 +26,9 @@
 
 <img width="1033" height="848" alt="{A963A9C3-0DE1-4E21-A3D1-3883D045BA5E}" src="https://github.com/user-attachments/assets/d419c6a5-7abc-4bc4-a484-1823d58a6da5" />
 
+<p>Take snapshot for the base VM.</p>
+
+
 
 
 
