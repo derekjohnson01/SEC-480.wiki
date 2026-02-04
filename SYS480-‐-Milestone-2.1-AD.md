@@ -38,7 +38,92 @@
 Rename-Computer -NewName "your new name"
 ```
 
+## Configure active directory via powershell
 
+```
+# Install AD DS role
+Install-WindowsFeature -Name AD-Domain-Services -IncludeManagementTools
+
+# Promote to Domain Controller (creates new forest)
+Install-ADDSForest `
+    -DomainName "derek.local" `
+    -DomainNetBIOSName "DEREK" `
+    -InstallDns:$true `
+    -SafeModeAdministratorPassword (ConvertTo-SecureString "YourDSRMPassword123!" -AsPlainText -Force) `
+    -Force:$true
+
+# DNS role is installed with AD DS above, but if needed separately:
+Install-WindowsFeature -Name DNS -IncludeManagementTools
+
+# Create Forward Lookup Zone (if not auto-created with AD)
+Add-DnsServerPrimaryZone -Name "derek.local" -ReplicationScope "Forest"
+
+# Create Reverse Lookup Zone for 10.0.17.x
+Add-DnsServerPrimaryZone -NetworkID "10.0.17.0/24" -ReplicationScope "Forest"
+
+# Create A Records
+Add-DnsServerResourceRecordA -Name "vcenter" -ZoneName "derek.local" -IPv4Address "10.0.17.3" -CreatePtr
+Add-DnsServerResourceRecordA -Name "480-fw" -ZoneName "derek.local" -IPv4Address "10.0.17.2" -CreatePtr
+Add-DnsServerResourceRecordA -Name "xubuntu-wan" -ZoneName "derek.local" -IPv4Address "10.0.17.100" -CreatePtr
+
+# Create PTR Record for dc1 (A record should already exist from AD promotion)
+Add-DnsServerResourceRecordPtr -Name "4" -ZoneName "17.0.10.in-addr.arpa" -PtrDomainName "dc1.derek.local"
+
+# Enable Remote Desktop
+Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -Name "fDenyTSConnections" -Value 0
+
+# Allow RDP through Windows Firewall
+Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
+
+# Optional: Allow connections from computers running any version of RDP (less secure)
+Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server\WinStations\RDP-Tcp' -Name "UserAuthentication" -Value 0
+
+# Install DHCP role
+Install-WindowsFeature -Name DHCP -IncludeManagementTools
+
+# Authorize DHCP server in AD
+Add-DhcpServerInDC -DnsName "dc1.derek.local" -IPAddress 10.0.17.4
+
+# Suppress DHCP post-install configuration flag
+Set-ItemProperty -Path 'HKLM:\SOFTWARE\Microsoft\ServerManager\Roles\12' -Name "ConfigurationState" -Value 2
+
+# Create DHCP Scope
+Add-DhcpServerv4Scope `
+    -Name "480-WAN Scope" `
+    -StartRange 10.0.17.101 `
+    -EndRange 10.0.17.150 `
+    -SubnetMask 255.255.255.0 `
+    -State Active
+
+# Set Scope Options - Default Gateway (Router)
+Set-DhcpServerv4OptionValue -ScopeId 10.0.17.0 -Router 10.0.17.2
+
+# Set Scope Options - DNS Server
+Set-DhcpServerv4OptionValue -ScopeId 10.0.17.0 -DnsServer 10.0.17.4
+
+# Set Scope Options - DNS Domain Name
+Set-DhcpServerv4OptionValue -ScopeId 10.0.17.0 -DnsDomain "derek.local"
+
+# Restart DHCP service to apply changes
+Restart-Service DHCPServer
+
+# Create the user account
+New-ADUser `
+    -Name "derek-adm" `
+    -SamAccountName "derek-adm" `
+    -UserPrincipalName "derek-adm@derek.local" `
+    -AccountPassword (ConvertTo-SecureString "YourSecurePassword123!" -AsPlainText -Force) `
+    -Enabled $true `
+    -PasswordNeverExpires $true `
+    -ChangePasswordAtLogon $false
+
+# Add user to Domain Admins group
+Add-ADGroupMember -Identity "Domain Admins" -Members "derek-adm"
+
+# Also add to Enterprise Admins and Schema Admins for full admin rights
+Add-ADGroupMember -Identity "Enterprise Admins" -Members "derek-adm"
+Add-ADGroupMember -Identity "Schema Admins" -Members "derek-adm"
+```
 
 
 
