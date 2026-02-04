@@ -28,6 +28,16 @@
 
 <p>Take snapshot for the base VM.</p>
 
+<p>Network settings.</p>
+
+<img width="472" height="170" alt="{51F8EA16-AE1B-4753-A9F2-C85527A93D81}" src="https://github.com/user-attachments/assets/149c2e90-416d-4b15-951f-64b138db92e3" />
+
+<p>Powershell command to rename host.</p>
+
+```
+Rename-Computer -NewName "your new name"
+```
+
 
 
 
