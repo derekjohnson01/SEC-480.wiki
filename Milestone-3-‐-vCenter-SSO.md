@@ -16,5 +16,3 @@
 
 <img width="589" height="444" alt="image" src="https://github.com/user-attachments/assets/30713400-eca5-4684-ad29-7210f41bec41" />
 
-## Add derek.local domain admins to the vCenter administrators group
-
