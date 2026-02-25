@@ -1,6 +1,8 @@
 ## Key components
 **New-VMFromSnapshot**
+
 <p>This function asks for the user to authenticate with vcenter and then lists all the current VMs, snapshots for that VM, datacenters, VM hosts, and datastores to choose from. At the end you then enter your desired VM name. It then outputs your configuration settings and saves it to a configuration file.</p>
+
 ```
 function New-VMFromSnapshot {
     <#
@@ -119,6 +121,7 @@ function New-VMFromSnapshot {
 
 **Invoke-VMClone**
 <p>This function uses the outputted configuration file from the first function to run the commands needed to make a clone.</p>
+
 ```
 function Invoke-VMClone {
     <#
