@@ -2,7 +2,7 @@
 <p>Configure a vyos firewall using a ansible playbook where the user sets the vyos password and it copies over a vyos config with two configurable IP addresses for two interfaces along with other minimal vyos configuration like NAT and routing.</p>
 
 ### Initial configuration and gathering user input.
-``
+```
 ---
 - name: Configure VyOS FW-Blue1
   hosts: fw-blue1
@@ -50,5 +50,5 @@ name: Wait for VyOS to come back online
         delay: 10
         timeout: 300
         state: started
-``
+```
 <p>This is a really important part of the playbook because it allows ansible to not fail while the system is restarting by polling the ssh service on the host on port 22.</p>
