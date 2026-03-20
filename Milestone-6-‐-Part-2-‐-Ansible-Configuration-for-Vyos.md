@@ -22,26 +22,26 @@
       delegate_to: localhost
       ansible.builtin.set_fact:
         password_hash: "{{ vyos_password | password_hash('sha512') }}"
-``
+```
 
 ### Deploying jinja template to Vyos end point
-``
+```
 - name: Deploy config.boot from Jinja2 template
       ansible.builtin.template:
         src: config.boot.j2
         dest: /config/config.boot
-``
+```
 
 ### Restart the host
-``
+```
 - name: Reboot VyOS to apply configuration
       ansible.builtin.shell: nohup bash -c "sleep 2 && reboot" &
       async: 0
       poll: 0
-``
+```
 
 ### Polling for ssh to be back up
-``
+```
 name: Wait for VyOS to come back online
       delegate_to: localhost
       ansible.builtin.wait_for:
