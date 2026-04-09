@@ -45,7 +45,6 @@ Certificate generation doesn't need root privileges, so privilege escalation is 
 
 Tags this play so you can run it independently with `--tags generate-certs` if you ever need to regenerate certificates without reinstalling.
 
----
 
 ### Play 2: Install All Components
 
@@ -101,7 +100,6 @@ Repeats the instance definition from Play 1 so the installation knows which cert
 
 Prevents Ansible from erroring out when temp files are created with world-readable permissions. The Wazuh dashboard role requires this setting.
 
----
 
 ## wazuh-client.yml
 
